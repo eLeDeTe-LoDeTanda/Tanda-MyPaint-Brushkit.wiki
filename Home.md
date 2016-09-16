@@ -10,4 +10,8 @@ Versión completa de mis pinceles disponibles en la versión oficial de MyPaint 
 
 **Full version of my brushes availables in the official version of MyPaint (Set#3).**
 
+[Descargar](http://lodetanda.blogspot.com/p/brushkitmypaint.html)
+
+**[Download](http://lodetanda.blogspot.com/p/brushkitmypaint.html)**
+
 Tanda.
